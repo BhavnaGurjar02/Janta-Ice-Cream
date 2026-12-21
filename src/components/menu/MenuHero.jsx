@@ -1,13 +1,11 @@
 import { motion } from 'framer-motion';
-import { Languages, Search, Sparkles, X } from 'lucide-react';
+import { Search, Popsicle, X } from 'lucide-react';
 import { TOTAL_MENU_ITEMS, MENU_CATEGORIES } from '../../data/menuData';
 
 export function MenuHero({
   searchQuery,
   onSearchChange,
-  showGujarati,
-  onToggleGujarati,
-}) {
+  }) {
   return (
     <section className="relative overflow-hidden bg-vanilla-cream cream-pattern pt-10 pb-12 sm:pt-14 sm:pb-16">
       {/* Soft ambient pastel blobs */}
@@ -28,7 +26,7 @@ export function MenuHero({
             transition={{ duration: 0.5 }}
             className="inline-flex items-center gap-2 rounded-full bg-pure-white/90 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-chocolate-brown border border-chocolate-brown/10 shadow-xs"
           >
-            <Sparkles className="h-3.5 w-3.5 text-strawberry-pink" />
+            <Popsicle className="h-3.5 w-3.5 text-strawberry-pink" />
             Official Parlour Menu &amp; Prices
           </motion.span>
 
@@ -98,19 +96,7 @@ export function MenuHero({
               )}
             </div>
 
-            <button
-              type="button"
-              onClick={onToggleGujarati}
-              aria-pressed={showGujarati}
-              className={`inline-flex items-center justify-center gap-2 rounded-full px-5 py-3.5 text-sm font-semibold border transition-all cursor-pointer shrink-0 ${
-                showGujarati
-                  ? 'bg-chocolate-brown text-vanilla-cream border-chocolate-brown shadow-[0_10px_24px_-10px_rgba(91,53,40,0.4)]'
-                  : 'bg-pure-white text-chocolate-brown border-chocolate-brown/12 hover:bg-ice-cream-peach/45 shadow-xs'
-              }`}
-            >
-              <Languages className="h-4 w-4" />
-              <span>{showGujarati ? 'Gujarati Names: On' : 'Show Gujarati'}</span>
-            </button>
+
           </motion.div>
         </div>
       </div>

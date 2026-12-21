@@ -41,19 +41,7 @@ export function MenuSectionBlock({ category, showGujarati }) {
           </div>
 
           <div className="flex-1">
-            <div className="flex flex-wrap items-center gap-2.5">
-              <span
-                className={`inline-flex items-center rounded-full px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-chocolate-brown border border-chocolate-brown/8 ${category.badgeClass}`}
-              >
-                {category.items.length} {category.items.length === 1 ? 'Item' : 'Items'}
-              </span>
-              {showGujarati && (
-                <span className="text-sm font-semibold text-chocolate-brown/70">
-                  {category.gujaratiTitle}
-                </span>
-              )}
-            </div>
-
+            
             <h2 className="mt-2.5 font-display text-2xl sm:text-3xl lg:text-[2.1rem] font-semibold text-chocolate-brown leading-tight">
               {category.title}
             </h2>
