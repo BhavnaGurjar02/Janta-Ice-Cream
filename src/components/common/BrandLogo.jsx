@@ -10,7 +10,7 @@ import { BRAND } from '../../data/siteData';
 export function BrandLogo({ variant = 'dark', size = 'md', showTagline = true }) {
   const [imageMissing, setImageMissing] = useState(!BRAND.hasLogoFile);
 
-  const imgHeight = size === 'lg' ? 'h-12' : 'h-10';
+  const imgHeight = size === 'lg' ? 'h-24' : 'h-20';
   const titleSize = size === 'lg' ? 'text-2xl' : 'text-xl';
   const isLight = variant === 'light';
 
@@ -29,17 +29,8 @@ export function BrandLogo({ variant = 'dark', size = 'md', showTagline = true })
 
   return (
     <div className="flex items-center gap-2.5 select-none">
-      {/* <div
-        className={`flex items-center justify-center rounded-2xl transition-transform duration-300 group-hover:rotate-6 ${
-          size === 'lg' ? 'h-12 w-12' : 'h-10 w-10'
-        } ${
-          isLight
-            ? 'bg-vanilla-cream/15 text-strawberry-pink border border-vanilla-cream/20'
-            : 'bg-strawberry-pink/45 text-chocolate-brown border border-chocolate-brown/10'
-        }`}
-        aria-hidden="true"
-      > */}
-        <img src="/images/logo.png" alt="logo" className='w-34'/>
+     
+        <img src="/images/logo.png" alt="logo" className='w-[100px]'/>
       {/* </div> */}
       <div className="flex flex-col leading-none">
         <span

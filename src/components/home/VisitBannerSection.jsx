@@ -33,7 +33,7 @@ export function VisitBannerSection() {
               </p>
 
               <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
-                <Button to="/contact" variant="cream" size="lg">
+                <Button to="/visit" variant="cream" size="lg">
                   <MapPin className="h-4.5 w-4.5" />
                   Plan Your Visit
                 </Button>
