@@ -113,8 +113,13 @@ export function Footer() {
           </p>
           <p className="inline-flex items-center gap-1.5">
            <a href="https://github.com/BhavnaGurjar02" target="_blank" rel="noopener noreferrer" classNamw="hover:text-white transition-colors">
-            https://github.com/BhavnaGurjar02</a>
-            <Heart className="h-3.5 w-3.5 text-strawberry-pink fill-strawberry-pink" />
+            Designed & Developed by
+            <br />
+            <span className="inline-flex items-center gap-1">
+             <strong> https://github.com/BhavnaGurjar02</strong>
+             <Heart className="h-3.5 w-3.5 text-strawberry-pink fill-strawberry-pink shrink-0" />
+             </span>
+             </a>
             {/* <span>since {BRAND.established} &middot; Bulk Orders Accepted</span> */}
           </p>
         </div>
