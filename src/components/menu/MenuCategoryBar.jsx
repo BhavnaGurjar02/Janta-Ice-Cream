@@ -7,12 +7,12 @@ export function MenuCategoryBar({ categories, activeCategory, onSelectCategory }
   ];
 
   return (
-    <div className="sticky top-[68px] sm:top-[72px] z-30 border-y border-chocolate-brown/10 bg-pure-white/92 backdrop-blur-md shadow-[0_10px_26px_-18px_rgba(91,53,40,0.2)]">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div className="sticky top-[90px] sm:top-[90px] z-30 border-y border-chocolate-brown/10 bg-pure-white/92 backdrop-blur-md shadow-[0_10px_26px_-18px_rgba(91,53,40,0.2)]">
+      <div className="mx-auto max-w-[82rem] px-4 sm:px-6 lg:px-8">
         <div
           role="tablist"
           aria-label="Filter menu by category"
-          className="flex items-center gap-2 overflow-x-auto py-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+          className="flex items-center gap-1 overflow-x-auto py-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         >
           {allTabs.map((tab) => {
             const isActive = activeCategory === tab.id;

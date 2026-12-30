@@ -5,6 +5,7 @@ import { SignatureFlavoursSection } from '../components/home/SignatureFlavoursSe
 import { HeritageSection } from '../components/home/HeritageSection';
 import { CraftPromiseSection } from '../components/home/CraftPromiseSection';
 import { GalleryPreviewSection } from '../components/home/GalleryPreviewSection';
+import { CustomerReviewsSection } from '../components/home/CustomerReviewsSection';
 import { VisitBannerSection } from '../components/home/VisitBannerSection';
 
 export function HomePage() {
@@ -17,6 +18,7 @@ export function HomePage() {
       <HeritageSection />
       <CraftPromiseSection />
       <GalleryPreviewSection />
+      <CustomerReviewsSection />
       <VisitBannerSection />
     </>
   );

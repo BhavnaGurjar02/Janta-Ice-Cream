@@ -1,13 +1,23 @@
 export const BRAND = {
-  name: 'Janta Ice Cream',
-  tagline: 'Since 1995',
+  name: 'Real Janta Ice Cream',
+  shortName: 'Janta Ice Cream',
+  tagline: 'The Real Test of... Ice Creams...',
+  badge: "Town's Famous",
   established: '1995',
-  // Place the original logo image at public/images/brand/janta-logo.png
-  // and flip hasLogoFile to true to display it across Navbar & Footer.
-  logoPath: '/images/brand/janta-logo.png',
-  hasLogoFile: false,
+  // Original logo uploaded by the owner lives at public/images/logo.png
+  logoPath: '/images/logo.png',
+  hasLogoFile: true,
+  isVegetarian: true,
+  acceptsBulkOrders: true,
   shortDescription:
-    'Handcrafted scoops, traditional kulfi, and timeless creamy desserts brought to families with pure ingredients and warm hospitality since 1995.',
+    'Town’s famous 100% vegetarian ice cream parlour serving handcrafted scoops, falooda, cold coco, lassi, and matla kulfi at Kamrej Char Rasta, Surat since 1995.',
+  address: 'Shop No. C-29, Laxmi Residency, Kamrej Char Rasta - Surat.',
+  phones: ['+91 95372 02480', '+91 94268 65231', '+91 79844 33616'],
+  email: 'govindsinghdarbar47@gmail.com',
+  facebookHandle: '@realjantaicecream44',
+  facebookUrl: 'https://www.facebook.com/realjantaicecream44',
+  website: 'www.realjantaicecream.com',
+  websiteUrl: 'https://www.realjantaicecream.com',
 };
 
 export const NAV_LINKS = [
@@ -23,9 +33,9 @@ export const MARQUEE_ITEMS = [
   'Traditional Kulfi',
   'Royal Falooda',
   'Fresh Fruit Creams',
-  'Rich Chocolate Fudge',
+  'Surat Cold Coco',
   'Handcrafted Since 1995',
-  'Family Celebrations',
+  'We Accept Bulk Orders',
   '100% Vegetarian',
 ];
 
@@ -72,7 +82,6 @@ export const HOME_CATEGORIES = [
   },
 ];
 
-// Tasting profile notes intentionally omit invented product prices until the official menu is provided.
 export const FLAVOUR_PROFILES = [
   {
     id: 'vanilla-classic',
@@ -174,5 +183,147 @@ export const GALLERY_PREVIEW = [
     alt: 'Assorted handcrafted ice cream scoops in a waffle bowl',
     caption: 'Four-Flavour Waffle Bowl',
     span: 'md:col-span-2 md:row-span-1',
+  },
+];
+
+export const ABOUT_STORY_CHAPTERS = [
+  {
+    id: 'ch-1',
+    step: '1995',
+    title: 'Where Our Story Began',
+    description:
+      'Started in 1995 with a simple goal—serve rich, honest, 100% vegetarian ice cream that makes every evening outing feel special.',
+    tint: 'bg-ice-cream-peach/65',
+  },
+  {
+    id: 'ch-2',
+    step: 'Craft',
+    title: 'Authentic Flavours & Variety',
+    description:
+      'From Janta Special and Kesar Pista tubs to traditional Matla Kulfi, Special Falooda, Surat-style Cold Coco, Lassi, and fresh seasonal fruit varieties.',
+    tint: 'bg-strawberry-pink/45',
+  },
+  {
+    id: 'ch-3',
+    step: 'Community',
+    title: "Kamrej's Familiar Sweet Stop",
+    description:
+      'Known across the neighbourhood as Town’s Famous, our parlour at Laxmi Residency, Kamrej Char Rasta welcomes families, students, and friends every day.',
+    tint: 'bg-soft-mint/65',
+  },
+  {
+    id: 'ch-4',
+    step: 'Celebrations',
+    title: 'Bulk Orders for Every Occasion',
+    description:
+      'Whether it is a wedding, birthday, festival, or family gathering, we accept bulk orders so everyone can enjoy the real taste of Janta Ice Cream together.',
+    tint: 'bg-pure-white',
+  },
+];
+
+export const ABOUT_VALUES = [
+  {
+    id: 'veg',
+    icon: 'Leaf',
+    title: '100% Vegetarian',
+    description: 'Every scoop, falooda, shake, kulfi, and seasonal cup is proudly vegetarian.',
+    tint: 'bg-soft-mint/70',
+  },
+  {
+    id: 'quality',
+    icon: 'Award',
+    title: 'Timeless Taste Since 1995',
+    description: 'Decades of consistent flavours that grandparents, parents, and kids all enjoy.',
+    tint: 'bg-ice-cream-peach/65',
+  },
+  {
+    id: 'variety',
+    icon: 'Sparkles',
+    title: 'Something For Everyone',
+    description: 'Classic creamery tubs, Surat Cold Coco, thick lassi, falooda, fruit salads, and cones.',
+    tint: 'bg-strawberry-pink/45',
+  },
+  {
+    id: 'honest',
+    icon: 'Heart',
+    title: 'Honest Parlour Hospitality',
+    description: 'Straightforward counter prices and warm service at every single visit.',
+    tint: 'bg-vanilla-cream',
+  },
+];
+
+// Featured sample testimonials styled after real menu favourites; replace with verified customer quotes anytime.
+export const CUSTOMER_REVIEWS = [
+  {
+    id: 'rev-1',
+    name: 'Priya Patel',
+    initials: 'PP',
+    location: 'Kamrej, Surat',
+    favourite: 'Janta Special & Falooda',
+    rating: 5,
+    quote:
+      'Our family has been coming here on summer evenings for years. Janta Special and Rajbhog Falooda always taste rich, and consistently delicious.',
+    tint: 'bg-ice-cream-peach/60',
+    avatarBg: 'bg-chocolate-brown text-vanilla-cream',
+  },
+  {
+    id: 'rev-2',
+    name: 'Rohan Desai',
+    initials: 'RD',
+    location: 'Laxmi Residency, Surat',
+    favourite: 'Cold Coco',
+    rating: 5,
+    quote:
+      'Thick, chilled Cold Coco with ice cream on top is my go-to stop after work. Honest prices and friendly service every single time.',
+    tint: 'bg-pure-white',
+    avatarBg: 'bg-strawberry-pink text-chocolate-brown',
+  },
+  {
+    id: 'rev-3',
+    name: 'Meena Shah',
+    initials: 'MS',
+    location: 'Kamrej Char Rasta',
+    favourite: 'Matla Kulfi',
+    rating: 5,
+    quote:
+      'The Mawa Rabdi and Kesar Pista Matla Kulfi remind us of childhood treats. It is wonderful to have a 100% vegetarian parlour the whole family trusts.',
+    tint: 'bg-soft-mint/65',
+    avatarBg: 'bg-chocolate-brown text-vanilla-cream',
+  },
+  {
+    id: 'rev-4',
+    name: 'Hitesh Parmar',
+    initials: 'HP',
+    location: 'Surat',
+    favourite: 'Bulk Orders · 1 Ltr Tubs',
+    rating: 5,
+    quote:
+      'We booked bulk 1 Ltr tubs of Kesar Pista and American Dryfruit for a family function. Everything was fresh, neatly packed, and loved by all our guests.',
+    tint: 'bg-strawberry-pink/40',
+    avatarBg: 'bg-pure-white text-chocolate-brown',
+  },
+  {
+    id: 'rev-5',
+    name: 'Kajal Joshi',
+    initials: 'KJ',
+    location: 'Kamrej, Surat',
+    favourite: 'Kesar Mango Lassi',
+    rating: 5,
+    quote:
+      'Their Special Lassi and Fresh Seasonal varieties are so refreshing. Tender Coconut and Mango Tukda never disappoint.',
+    tint: 'bg-vanilla-cream',
+    avatarBg: 'bg-ice-cream-peach text-chocolate-brown',
+  },
+  {
+    id: 'rev-6',
+    name: 'Ankit Solanki',
+    initials: 'AS',
+    location: 'Surat',
+    favourite: 'Kaju Anjeer Shake',
+    rating: 5,
+    quote:
+      'Great variety in one place—from simple cones for kids to rich Kaju Badam shakes and falooda for elders. Truly town’s famous!',
+    tint: 'bg-pure-white',
+    avatarBg: 'bg-soft-mint text-chocolate-brown',
   },
 ];

@@ -67,7 +67,7 @@ export function Navbar() {
         </nav>
 
         <div className="hidden md:flex items-center">
-          <Button to="/contact" size="sm" variant="primary">
+          <Button to="/visit" size="sm" variant="primary">
             <MapPin className="h-4 w-4" />
             Visit Parlour
           </Button>
@@ -117,7 +117,7 @@ export function Navbar() {
               })}
               <div className="pt-2">
                 <Button
-                  to="/contact"
+                  to="/visit"
                   variant="primary"
                   className="w-full justify-center"
                   onClick={closeMenu}

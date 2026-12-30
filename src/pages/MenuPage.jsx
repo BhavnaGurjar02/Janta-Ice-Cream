@@ -48,8 +48,8 @@ export function MenuPage() {
       <MenuHero
         searchQuery={searchQuery}
         onSearchChange={setSearchQuery}
-        showGujarati={showGujarati}
-        onToggleGujarati={() => setShowGujarati((prev) => !prev)}
+        
+        
       />
 
       <MenuCategoryBar
@@ -65,7 +65,7 @@ export function MenuPage() {
               <MenuSectionBlock
                 key={category.id}
                 category={category}
-                showGujarati={showGujarati}
+                
               />
             ))
           ) : (
@@ -81,7 +81,7 @@ export function MenuPage() {
                 another keyword or browse all categories.
               </p>
               <div className="mt-6 flex justify-center gap-3">
-                <Button
+                {/* <Button
                   variant="primary"
                   size="sm"
                   onClick={() => {
@@ -90,7 +90,7 @@ export function MenuPage() {
                   }}
                 >
                   Reset Filters
-                </Button>
+                </Button> */}
               </div>
             </div>
           )}
